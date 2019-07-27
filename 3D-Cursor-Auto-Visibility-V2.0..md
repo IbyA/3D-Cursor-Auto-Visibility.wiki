@@ -21,6 +21,8 @@ V2.0 now has a mini UI that allows you to customise the shortcut via a mini UI i
 4. Go to Edit>Preferences
 5. Click on Addons tab and select/check the addon
 7. Change the Shortcut to your liking.
+8. (Optional) Hide 3D Cursor in each workspace using either the Viewport Overlay shortcut you set for 'Tap or Hold for 3D Cursor Visibility shortcut' through the Viewport overlay. Then Go to File > defaults > Save Startup FIle to make the 3D Cursor hidden every time you open up Blender 
+9. Restart Blender
 
 # How to use
 For 3D Cursor Auto-Visibility:
