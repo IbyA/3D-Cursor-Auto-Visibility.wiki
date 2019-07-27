@@ -3,6 +3,8 @@ Welcome to the 3D-Cursor-Auto-Visibility wiki!
 # Summary
 I noticed that when you hide the 3D Cursor via viewport overlay and Press the 3D Cursor shortcut, the 3d cursor doesn't reappear. This addon is an improvement to that 3D Cursor viewport overlay and adds bit more automation to the 3D Cursors visibility. 
 
+Addon for Blender 2.8 or above
+
 # Description
 if the shortcut ( 'C' for industry compatible and ' \' for default and 27X) is pressed, it reveals the 3D Cursor and sets the active tool to 3D Cursor but then when using a different tool, it automatically hides.  It’s a much better than manually hiding/unhiding the 3D Cursor in the Viewport Overlay feature than assigning a shortcut and its really useful feature for other artists and save them from manually hiding and unhiding via viewport overlay too much. 
 
@@ -23,15 +25,26 @@ V2.0 now has a mini UI that allows you to customise the shortcut via a mini UI i
 # How to use
 For 3D Cursor Auto-Visibility:
 
-First check if the 3D Cursor is Hidden via Viewport overlay. The addon should already do that for you. (It doesnt Auto-Hide the 3D Cursor when it is already visible. It will just set the tool to 3D Cursor. This is for those special cases you dont want to Auto-Hide the 3D Cursor)
+First, check if the 3D Cursor is Hidden via Viewport overlay. The addon should already do that for you. (It doesn't Auto-Hide the 3D Cursor when it is already visible. It will just set the tool to 3D Cursor. This is for those special cases you don't want to Auto-Hide the 3D Cursor)
 
 Press the " \ "  for standard Blender, 27X or your own keymap preferences and " C " for Industry compatible keymap or whatever you changed the shortcut to.  When you use a different tool, the 3d Cursor should Auto-Hide for you.
 
 For Tap or Hold for 3D Cursor Visibility:
 
-Tap " ; "  key or whatever shortcut you have set it to for toggling the the visibilty of the 3D Cursor on or off and to switch tools to either the 3D Cursor tool or the previous tool 
+Tap " ; "  key or whatever shortcut you have set it to for toggling the visibilty of the 3D Cursor on or off and to switch tools to either the 3D Cursor tool or the previous tool 
 OR
 Hold Down " ; " or whatever shortcut you have set it to in order to reveal and set the 3D Cursor tool and then on release will Hide the 3D Cursor and Set tool to the previous tool you were using.
+
+
+# Error Fix
+If you encounter any errors pressing the shortcuts (Particularly Tap or Hold for 3D Cursor Visibility), restart Blender and it should work fine. 
+
+If the issue still persists:
+1. Remove the Addon
+2. Reset the Keymaps back to defaults
+3. Delete the Blender Foundation folder in C:\Users\(YOUR USERNAME)\AppData\Roaming (Don't Worry, Blender will regenerate this folder)
+4. Reinstall the addon using the steps above.
+
 
 # Special Thanks
 - iceythe from Blenderartists.org
